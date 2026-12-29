@@ -16,7 +16,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.7",
     "browser-sync": "^3.0.2",
-    "cssnano": "^5.1.12",
+    "cssnano": "^10.1.1",
     "delete": "^1.1.0",
     "gulp": "^4.0.2",
     "gulp-concat": "^2.6.1",
